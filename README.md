@@ -14,14 +14,7 @@ A browser-based file utility website built with Streamlit.
 - Bulk image compression to WEBP/JPEG/PNG
 - Drag-and-drop file upload, responsive layout, dark theme
 
-## Deploy online with Streamlit Community Cloud
 
-1. Create a GitHub repository and upload this folder's contents.
-2. Go to [Streamlit Community Cloud](https://share.streamlit.io/) and sign in with GitHub.
-3. Click **Create app**, select the repository and branch, and use `app.py` as the entrypoint.
-4. Click **Deploy**. Streamlit installs the Python packages in `requirements.txt` and the Linux packages in `packages.txt`.
-
-The hosted app processes uploaded files on the deployment server, not on a visitor's computer. Add a privacy policy, authentication, upload limits, and abuse protection before sharing it publicly or accepting sensitive files.
 
 ## Run locally
 
