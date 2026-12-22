@@ -9,6 +9,8 @@ __pycache__/
 .DS_Store
 .idea/
 .vscode/
+.agents/
+.claude/
 
 # Streamlit's local cache
 .streamlit/secrets.toml
