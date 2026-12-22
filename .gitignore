@@ -1,0 +1,14 @@
+# Python virtual environments and build artifacts
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+# Local configuration and editor files
+.env
+.DS_Store
+.idea/
+.vscode/
+
+# Streamlit's local cache
+.streamlit/secrets.toml
